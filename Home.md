@@ -13,7 +13,10 @@ Hardcore24 is a multi-world compatible hardcore plugin made by BlueNightFury46 (
 
 Every full Moon there is a 1/4, or so chance that a Blood Moon will occur, as a result all Skeletons and Zombies will gain Netherite armour for the duration of the Blood Moon (which can be set using the config option ```blood-moon-duration```). 
 
-*Please note that for a Blood-Moon to occur you need to set the ```do-blood-moon``` config option in Hardcore24's config.yml to true*
+*Please note that for a Blood-Moon to occur you need to set the ```do-blood-moon``` config option in Hardcore24's config.yml to true*<br>
+
+## Ender chest warning!<br>
+> Hardcore24 will empty the contents of dead players Ender chests on to the ground and add them to their player drops!<br><br>
 
 
 ## Commands:
@@ -44,26 +47,28 @@ respawn-location:
   x: 0.0
   y: 0.0
   z: 0.0
-  world: world
+  world: 'world'
 # The world they get sent to after respawning
 #
 hardcore-world:
   hardcore-normal: 'hardcore'
-  hardcore-nether: hardcore_nether
-  hardcore-end: hardcore_end
+  hardcore-nether: 'hardcore_nether'
+  hardcore-end: 'hardcore_end'
 # Configure the hardcore worlds
 # Note: If you don't have a nether and end world then rename them to a world that doesn't exist
 hardcore-config:
   server-timezone: 'GMT'
   harder-mobs: false
-  do-blood-moon: true
+  do-blood-moon: false
+  # ^ Enables the optional Blood-Moon feature. The Blood Moon spawns full Netherite mobs every couple full Moons for a specified time.
   blood-moon-duration: 2.0
   # in hrs (above)
   death-ban-time: 24.0
-  can't-place-shulker-during-damage: false
-  # ^ above is the time you want to ban the player for in hours ^
+  # in hours, above ^
   allow-instant-respawn: true
   # Recommended, turns on instant respawn for the hardcore worlds, which skips the respawn screen.
+  can't-place-shulker-during-damage: false
+  # Warning! The above feature is experimental and may cause issues
   death-ban-exclude-ops: true
   # If true operators will be excluded from the death ban
 hardcore-message-config:
@@ -73,12 +78,12 @@ hardcore-message-config:
   ```
 <br><br>
 ## Config.yml quick links
- [Respawn location](#respawn-location)
+ [Respawn location](#respawn-location)<br>
 
-<br>
+
 ## respawn-location
-> This is the data for the world dead players get sent back to
-<br>
+> This is the data for the world dead players get sent back to<br>
+
 #### respawn-location.world
 > The world you want dead players to get teleported back to
 
@@ -89,9 +94,9 @@ hardcore-message-config:
 > The y coordinate of the world you want dead players to get teleported back to
 
 #### respawn-location.z
-> The z coordinate of the world you want dead players to get teleported back to
+> The z coordinate of the world you want dead players to get teleported back to<br><br>
 
-### hardcore-worlds
+## hardcore-worlds
 > This is the data for which worlds to use as hardcore <br>
 #### hardcore-worlds.hardcore-normal
 > The name of the overworld for your hardcore server
@@ -100,14 +105,49 @@ hardcore-message-config:
 > The name of the nether world for your hardcore server
 
 #### hardcore-worlds.hardcore-end
-> The name of the end world for your hardcore server
+> The name of the end world for your hardcore server<br><br>
 
-<br>
-### hardcore-config
+## hardcore-config<br>
 > This section contains the general config options for the plugin<br>
-#### hardcore-config.server-timezone
+#### hardcore-config.server-timezone<br>
 > This sets the server timezone displayed when the players unban time gets displayed, there is an example below.
-![This image shows a screenshot of a the Minecraft chat, with the golden text, it says the following: "You died in hardcore! Don't worry, you can join again on the 29th of August at 19:17 (GMT)](https://bluenightfury46.dev/papermc/gmt_example.png)<br>
+![This image shows a screenshot of a the Minecraft chat, with the golden text, it says the following: "You died in hardcore! Don't worry, you can join again on the 29th of August at 19:17 (GMT)](https://bluenightfury46.dev/papermc/gmt_example.png)<br><br>
+
+#### hardcore-config.harder-mobs<br>
+> This enables the harder mobs feature, which gives all Skeletons and Zombies 3 pieces of Iron armour and 1 piece of Diamond armour every full Moon for the duration of the night<br>
+
+#### hardcore-config.do-blood-moon<br>
+> This enables the Blood Moon feature, as described above<br>
+
+#### hardcore-config.blood-moon-duration<br>
+> This sets the duration of the Blood Moon, it uses hours, so a value of 0.5 is half an hour.<br>
+
+#### hardcore-config.death-ban-time<br>
+> This sets the default time period that a player gets banned for on death<br>
+
+#### hardcore-config.allow-instant-respawn<br>
+> This allows Hardcore24 to turn instant respawn on in the worlds set as hardcore, we highly recommend this to be turned on, since it skips the respawn screen<br>
+
+#### hardcore-config.can't-place-shulker-during-damage<br>
+> Warning! This feature is experimental and may cause issues, it stops players from placing Shulker boxes, or opening chests for a couple of seconds.<br>
+
+#### hardcore-config.death-ban-exclude-ops<br>
+> This setting excludes operators from the death ban<br>
+
+## hardcore-message-config<br>
+> This is the config for all of the texts for the plugin<br><br>
+
+#### hardcore-message-config.blood-moon-message<br>
+> This sets the message sent in chat to all players when a Blood moon starts<br>
+
+#### hardcore-message-config.blood-moon-title-message<br>
+> This sets the title shown to the player when a Blood moon starts<br>
+
+#### hardcore-message-config.blood-moon-subtitle-message<br>
+> This sets the subsitle shown to the player when a Blood moon starts
+
+
+
 
 
 
