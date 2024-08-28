@@ -77,7 +77,8 @@ hardcore-message-config:
 
 <br>
 ## respawn-location
->
+> This is the data for the world dead players get sent back to
+<br>
 #### respawn-location.world
 > The world you want dead players to get teleported back to
 
@@ -91,6 +92,25 @@ hardcore-message-config:
 > The z coordinate of the world you want dead players to get teleported back to
 
 ### hardcore-worlds
+> This is the data for which worlds to use as hardcore <br>
+#### hardcore-worlds.hardcore-normal
+> The name of the overworld for your hardcore server
+
+#### hardcore-worlds.hardcore-nether
+> The name of the nether world for your hardcore server
+
+#### hardcore-worlds.hardcore-end
+> The name of the end world for your hardcore server
+
+<br>
+### hardcore-config
+> This section contains the general config options for the plugin<br>
+#### hardcore-config.server-timezone
+> This sets the server timezone displayed when the players unban time gets displayed, there is an example below.
+![This image shows a screenshot of a the Minecraft chat, with the golden text, it says the following: "You died in hardcore! Don't worry, you can join again on the 29th of August at 19:17 (GMT)](https://bluenightfury46.dev/papermc/gmt_example.png)<br>
+
+
+
 
 <br><br>
   
