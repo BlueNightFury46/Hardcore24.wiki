@@ -4,8 +4,8 @@ Hardcore24 is a multi-world compatible hardcore plugin made by BlueNightFury46 (
 ## Quick links:
 [Blood Moons](#blood-moons)<br>
 [Commands](#commands)<br>
-[Raw config.yml](https://github.com/BlueNightFury46/Hardcore24/wiki/Home/#raw-configyml)<br>
-[config.yml](https://github.com/BlueNightFury46/Hardcore24/wiki/Home/#configyml-quick-links)<br>
+[Raw config.yml](#raw-configyml)<br>
+[config.yml](#configyml-quick-links)<br>
 
 
 ## Blood Moons...
@@ -79,9 +79,9 @@ hardcore-message-config:
 <br><br>
 ## Config.yml quick links
  [Respawn location](#respawn-location)<br>
- [Hardcore worlds](https://github.com/BlueNightFury46/Hardcore24/wiki/Home/#hardcore-worlds)<br>
- [Hardcore general config](https://github.com/BlueNightFury46/Hardcore24/wiki/Home/#hardcore-config)<br>
- [Hardcore message config](https://github.com/BlueNightFury46/Hardcore24/wiki/Home/#hardcore-message-config)<br>
+ [Hardcore worlds](#hardcore-worlds)<br>
+ [Hardcore general config](#hardcore-config)<br>
+ [Hardcore message config](#hardcore-message-config)<br>
 
 
 ## respawn-location
