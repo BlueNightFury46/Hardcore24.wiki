@@ -4,6 +4,7 @@ Hardcore24 is a multi-world compatible hardcore plugin made by BlueNightFury46 (
 ## Quick links:
 [Blood Moons](#blood-moons)<br>
 [Commands](#commands)
+[Raw config.yml)[#raw-config.yml]
 
 
 ## Blood-Moons...
@@ -35,8 +36,10 @@ Every full Moon there is a 1/4, or so chance that a Blood Moon will occur, as a 
 
 
 
-## config.yml
-```respawn-location:
+## raw-config.yml
+```
+
+respawn-location:
   x: 0.0
   y: 0.0
   z: 0.0
