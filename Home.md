@@ -3,8 +3,8 @@ Hardcore24 is a multi-world compatible hardcore plugin made by BlueNightFury46 (
 
 ## Quick links:
 [Blood Moons](#blood-moons)<br>
-[Commands](#commands)
-[Raw config.yml)[#raw-config.yml]
+[Commands](#commands)<br>
+[Raw config.yml](#raw-config.yml)
 
 
 ## Blood-Moons...
@@ -70,6 +70,23 @@ hardcore-message-config:
   blood-moon-title-message: '§cThe Blood Moon Rises Once Again!§c'
   blood-moon-subtitle-message: '§4Mobs you find will have stronger armour§4'
   ```
+
+## Config.yml-quick-links
+ [Temp]()
+
+
+
+### respawn-location.world
+> The world you want dead players to get teleported back to
+
+### respawn-location.x
+> The x coordinate of the world you want dead players to get teleported back to
+
+### respawn-location.y
+> The y coordinate of the world you want dead players to get teleported back to
+
+### respawn-location.z
+> The z coordinate of the world you want dead players to get teleported back to
   
   ### Contact me!
   > If you wish to contact me for either a bug report, or feature request; you can do so via my website [BlueNightFury46.dev](https://BlueNightFury46.dev), or via my email [hardcore24@bluenightfury46.dev](mailto:hardcore24@bluenightfury46.dev)
