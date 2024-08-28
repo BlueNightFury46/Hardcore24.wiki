@@ -79,6 +79,9 @@ hardcore-message-config:
 <br><br>
 ## Config.yml quick links
  [Respawn location](#respawn-location)<br>
+ [Hardcore worlds](https://github.com/BlueNightFury46/Hardcore24/wiki/Home/_edit#hardcore-worlds)<br>
+ [Hardcore general config](https://github.com/BlueNightFury46/Hardcore24/wiki/Home/_edit#hardcore-config)<br>
+ [Hardcore message config](https://github.com/BlueNightFury46/Hardcore24/wiki/Home/_edit#hardcore-message-config)<br>
 
 
 ## respawn-location
