@@ -14,10 +14,27 @@ Every full Moon there is a 1/4, or so chance that a Blood Moon will occur, as a 
 
 
 
+### /hardcore remove &lt;player> &lt;time>
+> - *Used to "Revive" a dead player, mainly for moderation and requires the permission hardcore.commands and works  on offline players. The &## Commands:
+
+
+
 /hardcore remove &lt;player> &lt;time>
-> - *Used to "Revive" a dead player, mainly for moderation and requires the permission hardcore.commands and works  on offline players, &lt;time&rt; section optional but specifies a custom unban time*
+> - *Used to "Revive" a dead player, mainly for moderation and requires the permission hardcore.commands and works  on offline players. The &lt;time> section is optional but specifies a custom unban time; if this section is left empty it will revert to the specified default ban time*
 
 /hardcore add &lt;player>
+> - *Used to lock out a player for 24 hours and requires the permission Hardcore.commands and works on offline players* <br>
+> Note: Requires the player to rejoin the game to take effect
+
+/hardcore log &lt;player>
+> - *Used to print the previous player log and displays info like who killed them
+    (if a player did), their death message and the time they died. Requires Hardcore.commands and does **NOT**    
+    count any sequential deaths until after the 24 hours have finished. Can also be used to check for the last Blood-Moon and works on offline players*
+
+/hardcore ping &lt;player>
+> - *Test command that returns the ping of a specified player*
+
+### /hardcore add &lt;player>
 > - *Used to lock out a player for 24 hours and requires the permission Hardcore.commands and works on offline players* <br>
 > Note: Requires the player to rejoin the game to take effect
 
