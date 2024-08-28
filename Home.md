@@ -4,7 +4,8 @@ Hardcore24 is a multi-world compatible hardcore plugin made by BlueNightFury46 (
 ## Quick links:
 [Blood Moons](#blood-moons)<br>
 [Commands](#commands)<br>
-[Raw config.yml](#raw-config.yml)
+[Raw config.yml](#raw-config.yml)<br>
+[config.yml](#config.yml-quick-links)<br>
 
 
 ## Blood-Moons...
@@ -34,7 +35,7 @@ Every full Moon there is a 1/4, or so chance that a Blood Moon will occur, as a 
 ### /hardcore ping &lt;player>
 > - *Test command that returns the ping of a specified player*
 
-
+<br><br>
 
 ## raw-config.yml
 ```
@@ -70,23 +71,28 @@ hardcore-message-config:
   blood-moon-title-message: '§cThe Blood Moon Rises Once Again!§c'
   blood-moon-subtitle-message: '§4Mobs you find will have stronger armour§4'
   ```
-
+<br><br>
 ## Config.yml-quick-links
- [Temp]()
+ [Respawn location](#respawn-location)
 
-
-
-### respawn-location.world
+<br>
+## respawn-location
+>
+#### respawn-location.world
 > The world you want dead players to get teleported back to
 
-### respawn-location.x
+#### respawn-location.x
 > The x coordinate of the world you want dead players to get teleported back to
 
-### respawn-location.y
+#### respawn-location.y
 > The y coordinate of the world you want dead players to get teleported back to
 
-### respawn-location.z
+#### respawn-location.z
 > The z coordinate of the world you want dead players to get teleported back to
+
+### hardcore-worlds
+
+<br><br>
   
   ### Contact me!
   > If you wish to contact me for either a bug report, or feature request; you can do so via my website [BlueNightFury46.dev](https://BlueNightFury46.dev), or via my email [hardcore24@bluenightfury46.dev](mailto:hardcore24@bluenightfury46.dev)
