@@ -2,7 +2,7 @@
 Hardcore24 is a multi-world compatible hardcore plugin made by BlueNightFury46 (me) with a bunch of fun features such as custom unban times, tab display names and a the Blood-Moon feature!
 
 
-## Blood Moon's...
+## Blood Moons...
 ![](https://bluenightfury46.dev/papermc/Blood_moon1.png)
 
 Every full Moon there is a 1/4, or so chance that a Blood Moon will occur, as a result all Skeletons and Zombies will gain Netherite armour for the duration of the Blood Moon (which can be set using the config option ```blood-moon-duration```). 
