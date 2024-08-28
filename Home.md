@@ -34,6 +34,7 @@ Every full Moon there is a 1/4, or so chance that a Blood Moon will occur, as a 
 > - *Used to print the previous player log and displays info like who killed them
     (if a player did), their death message and the time they died. Requires Hardcore.commands and does **NOT**    
     count any sequential deaths until after the 24 hours have finished. Can also be used to check for the last Blood-Moon and works on offline players*
+![This image an example of what the log feature looks like, it has data about the player's death location, time of death, date of death and way of death](https://bluenightfury46.dev/papermc/log_example.png)
 
 ### /hardcore ping &lt;player>
 > - *Test command that returns the ping of a specified player*
