@@ -15,6 +15,9 @@ Every full Moon there is a 1/3, or so chance that a Blood Moon will occur, as a 
 
 *Please note that for a Blood-Moon to occur you need to set the ```do-blood-moon``` config option in Hardcore24's config.yml to true*<br>
 
+### I want to manually trigger a Blood-Moon, how do I do that?
+> *Currently there is no inbuilt command to trigger a Blood-Moon, although if you wish to test it you can do /time set midnight, wait for a mob to spawn, then set it back to day, wait for another mob to spawn and continue to cycle through this until one appears*
+
 ## Ender chest warning!<br>
 > Hardcore24 will empty the contents of dead players Ender chests on to the ground and add them to their player drops!<br><br>
 
