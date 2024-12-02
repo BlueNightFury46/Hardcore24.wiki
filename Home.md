@@ -11,7 +11,7 @@ Hardcore24 is a multi-world compatible hardcore plugin made by BlueNightFury46 (
 ## Blood Moons...
 ![This image shows a screenshot of a Minecraft player looking at a zombie in full Netherite armour with the text "Blood-Moon", "Mobs you find will be stronger" across the middle of the screen](https://bluenightfury46.dev/papermc/Blood_moon1.png)
 
-Every full Moon there is a 1/4, or so chance that a Blood Moon will occur, as a result all Skeletons and Zombies will gain Netherite armour for the duration of the Blood Moon (which can be set using the config option ```blood-moon-duration```). 
+Every full Moon there is a 1/3, or so chance that a Blood Moon will occur, as a result all Skeletons and Zombies will gain Netherite armour for the duration of the Blood Moon (which can be set using the config option ```blood-moon-duration```). 
 
 *Please note that for a Blood-Moon to occur you need to set the ```do-blood-moon``` config option in Hardcore24's config.yml to true*<br>
 
